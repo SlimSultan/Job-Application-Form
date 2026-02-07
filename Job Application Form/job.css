@@ -1,0 +1,101 @@
+body {
+  background: white;
+  color: black;
+}
+
+.container {
+  background: rgb(241, 239, 236);
+  width: 80%;
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+label {
+  font-size: 1rem;
+}
+
+label:not(.availability-method) {
+  display: block;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+input:not(.availability-method-radio-btn),
+textarea {
+  background-color: #ffffff1a;
+  width: 95%;
+  border: 1px solid rgb(252, 88, 88);
+  border-radius: 5px;
+  padding: 10px;
+}
+
+#position {
+  background-color: #ffffff1a;
+  width: 99%;
+  border: 1px solid rgb(252, 88, 88);
+  border-radius: 5px;
+  padding: 10px;
+}
+
+input,
+input::placeholder,
+textarea {
+  color: rgb(87, 80, 80);
+}
+
+fieldset {
+  border: 1px solid rgb(112, 102, 102);
+  margin: 20px 6px;
+  padding: 20px;
+}
+
+.availability-method-radio-btn {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid gray;
+  vertical-align: bottom;
+}
+
+.availability-method-radio-btn::before {
+  display: block;
+  content: " ";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  transform: translate(3px, 3px) scale(0);
+  transition: all 0.3s ease-in;
+}
+
+.availability-method-radio-btn:checked::before {
+  transform: translate(3px, 3px) scale(1);
+  background-color: #165a16;
+}
+
+input[type="radio"]:checked {
+  border-color: #165a16;
+}
+
+.submit-btn {
+  width: 100%;
+  cursor: pointer;
+  background-color: rgb(3, 82, 23);
+  color: whitesmoke;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 20px;
+  font-size: 1rem;
+  display: block;
+  margin: 20px auto;
+}

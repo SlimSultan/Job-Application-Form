@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Application Form</title>
+    <link rel="stylesheet" href="job.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Job Application Form</h1>
+      <form>
+        <label for="name">Full Name:</label>
+        <input
+          type="name"
+          id="name"
+          name="full-name"
+          required
+          placeholder="Enter your name"
+        />
+
+        <label class="contact-method" for="email">Email: </label>
+        <input id="email" name="contact-email" type="email" required placeholder="Enter your email"/>
+
+        <label for="position">Position:</label>
+        <select id="position" name="position" required>
+          <option value="">Select a position</option>
+          <option value="software-engineer">Software Engineer</option>
+          <option value="product-manager">Product Manager</option>
+          <option value="designer">Designer</option>
+        </select>
+
+        <fieldset class="redio-group">
+          <legend>Availability:</legend>
+          <input
+            id="full-time"
+            type="radio"
+            name="availability"
+            value="full-time"
+            class="availability-method-radio-btn"
+            checked
+          />
+          <label for="full-time" class="availability-method">Full-Time </label>
+
+         
+          <input
+            id="part-time"
+            type="radio"
+            name="availability"
+            value="part-time"
+            class="availability-method-radio-btn"
+            checked
+          />
+          <label for="part-time" class="availability-method">Part-Time </label>
+        </fieldset>
+
+        <label for="notes"> Why do you want this job?</label>
+        <textarea id="message" name="message" rows="4" cols="50" placeholder="Write your motivation here..."></textarea>
+
+        <button class="submit-btn" type="submit">Submit Form</button>
+      </form>
+    </div>
+  </body>
+</html>
